@@ -1,0 +1,48 @@
+# Python environment
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+
+# Editors / operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs / temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# SQLite databases and sidecar files
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Large historical/generated CSVs
+data/historical_*.csv
+validation/spatial_validation_results.csv
+validation/spatial_power_tuning_results.csv
+
+# Backup folders/files
+data_backup/
+pages_backup/
+scale_up_backup/
+*backup*
