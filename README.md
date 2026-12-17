@@ -5,7 +5,9 @@
 AirPulse converts station readings into neighbourhood-level air quality estimates, calculates the Indian CPCB Air Quality Index (AQI), projects it 48 hours ahead, raises early warnings, and presents everything in an interactive Streamlit dashboard.
 
 ---
-
+**Team number: 7
+Team name:ApeX
+Names of all team members:Cheru Kerthik S**
 ## Table of Contents
 
 1. [Project Overview](#1-project-overview)
