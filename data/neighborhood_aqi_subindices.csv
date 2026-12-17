@@ -1,0 +1,439 @@
+﻿zone_id,zone_name,timestamp_utc,pollutant,rolling_mean,aqi_unit,window_hours,valid_hours_24h,valid_hours_window,sub_index,sub_index_status
+Z01,North Market,2026-12-16 18:00:00+00:00,CO,0.8306941938301373,mg/m3,8,1,1,,Insufficient hourly coverage
+Z01,North Market,2026-12-16 23:00:00+00:00,CO,0.6455589344108503,mg/m3,8,2,2,,Insufficient hourly coverage
+Z01,North Market,2026-12-17 00:00:00+00:00,CO,0.5977784692541878,mg/m3,8,3,3,,Insufficient hourly coverage
+Z01,North Market,2026-12-16 18:00:00+00:00,NO2,27.38182344490231,µg/m3,24,1,1,,Insufficient hourly coverage
+Z01,North Market,2026-12-16 23:00:00+00:00,NO2,23.79405020425427,µg/m3,24,2,2,,Insufficient hourly coverage
+Z01,North Market,2026-12-17 00:00:00+00:00,NO2,23.64501193309175,µg/m3,24,3,3,,Insufficient hourly coverage
+Z01,North Market,2026-12-16 18:00:00+00:00,O3,33.30457215076619,µg/m3,8,1,1,,Insufficient hourly coverage
+Z01,North Market,2026-12-16 23:00:00+00:00,O3,30.971916139217804,µg/m3,8,2,2,,Insufficient hourly coverage
+Z01,North Market,2026-12-17 00:00:00+00:00,O3,29.11790670532527,µg/m3,8,3,3,,Insufficient hourly coverage
+Z01,North Market,2026-12-16 18:00:00+00:00,PM10,81.30492294390118,µg/m3,24,1,1,,Insufficient hourly coverage
+Z01,North Market,2026-12-16 23:00:00+00:00,PM10,72.48985989618261,µg/m3,24,2,2,,Insufficient hourly coverage
+Z01,North Market,2026-12-17 00:00:00+00:00,PM10,72.3539777492381,µg/m3,24,3,3,,Insufficient hourly coverage
+Z01,North Market,2026-12-16 20:00:00+00:00,PM2.5,38.1770781426536,µg/m3,24,1,1,,Insufficient hourly coverage
+Z01,North Market,2026-12-17 00:00:00+00:00,PM2.5,40.393347665099824,µg/m3,24,2,2,,Insufficient hourly coverage
+Z01,North Market,2026-12-17 01:00:00+00:00,PM2.5,42.99066858783893,µg/m3,24,3,3,,Insufficient hourly coverage
+Z01,North Market,2026-12-16 18:00:00+00:00,SO2,16.535580966626853,µg/m3,24,1,1,,Insufficient hourly coverage
+Z01,North Market,2026-12-16 23:00:00+00:00,SO2,19.878686391313536,µg/m3,24,2,2,,Insufficient hourly coverage
+Z01,North Market,2026-12-17 00:00:00+00:00,SO2,20.654275201619225,µg/m3,24,3,3,,Insufficient hourly coverage
+Z02,East Park,2026-12-16 18:00:00+00:00,CO,0.6617024865476467,mg/m3,8,1,1,,Insufficient hourly coverage
+Z02,East Park,2026-12-16 23:00:00+00:00,CO,0.589330760624484,mg/m3,8,2,2,,Insufficient hourly coverage
+Z02,East Park,2026-12-17 00:00:00+00:00,CO,0.569606261651941,mg/m3,8,3,3,,Insufficient hourly coverage
+Z02,East Park,2026-12-16 18:00:00+00:00,NO2,27.784768059086165,µg/m3,24,1,1,,Insufficient hourly coverage
+Z02,East Park,2026-12-16 23:00:00+00:00,NO2,25.44058283773816,µg/m3,24,2,2,,Insufficient hourly coverage
+Z02,East Park,2026-12-17 00:00:00+00:00,NO2,25.376082773031214,µg/m3,24,3,3,,Insufficient hourly coverage
+Z02,East Park,2026-12-16 18:00:00+00:00,O3,33.25424602513239,µg/m3,8,1,1,,Insufficient hourly coverage
+Z02,East Park,2026-12-16 23:00:00+00:00,O3,28.821997396919876,µg/m3,8,2,2,,Insufficient hourly coverage
+Z02,East Park,2026-12-17 00:00:00+00:00,O3,27.49937630235556,µg/m3,8,3,3,,Insufficient hourly coverage
+Z02,East Park,2026-12-16 18:00:00+00:00,PM10,76.66410729374628,µg/m3,24,1,1,,Insufficient hourly coverage
+Z02,East Park,2026-12-16 23:00:00+00:00,PM10,71.01072393057564,µg/m3,24,2,2,,Insufficient hourly coverage
+Z02,East Park,2026-12-17 00:00:00+00:00,PM10,70.72279416187052,µg/m3,24,3,3,,Insufficient hourly coverage
+Z02,East Park,2026-12-16 20:00:00+00:00,PM2.5,40.278154380377146,µg/m3,24,1,1,,Insufficient hourly coverage
+Z02,East Park,2026-12-17 00:00:00+00:00,PM2.5,44.24637622211306,µg/m3,24,2,2,,Insufficient hourly coverage
+Z02,East Park,2026-12-17 01:00:00+00:00,PM2.5,46.90768245595692,µg/m3,24,3,3,,Insufficient hourly coverage
+Z02,East Park,2026-12-16 18:00:00+00:00,SO2,18.86684505593462,µg/m3,24,1,1,,Insufficient hourly coverage
+Z02,East Park,2026-12-16 23:00:00+00:00,SO2,20.975215595319128,µg/m3,24,2,2,,Insufficient hourly coverage
+Z02,East Park,2026-12-17 00:00:00+00:00,SO2,21.345992633802975,µg/m3,24,3,3,,Insufficient hourly coverage
+Z03,South Gate,2026-12-16 18:00:00+00:00,CO,0.8593960624833368,mg/m3,8,1,1,,Insufficient hourly coverage
+Z03,South Gate,2026-12-16 23:00:00+00:00,CO,0.8155892335181697,mg/m3,8,2,2,,Insufficient hourly coverage
+Z03,South Gate,2026-12-17 00:00:00+00:00,CO,0.8009335233419584,mg/m3,8,3,3,,Insufficient hourly coverage
+Z03,South Gate,2026-12-16 18:00:00+00:00,NO2,22.31106393189706,µg/m3,24,1,1,,Insufficient hourly coverage
+Z03,South Gate,2026-12-16 23:00:00+00:00,NO2,20.8606033638422,µg/m3,24,2,2,,Insufficient hourly coverage
+Z03,South Gate,2026-12-17 00:00:00+00:00,NO2,20.7325302576011,µg/m3,24,3,3,,Insufficient hourly coverage
+Z03,South Gate,2026-12-16 18:00:00+00:00,O3,26.099459612909286,µg/m3,8,1,1,,Insufficient hourly coverage
+Z03,South Gate,2026-12-16 23:00:00+00:00,O3,24.272329745464404,µg/m3,8,2,2,,Insufficient hourly coverage
+Z03,South Gate,2026-12-17 00:00:00+00:00,O3,23.442002851550836,µg/m3,8,3,3,,Insufficient hourly coverage
+Z03,South Gate,2026-12-16 18:00:00+00:00,PM10,76.40249587630744,µg/m3,24,1,1,,Insufficient hourly coverage
+Z03,South Gate,2026-12-16 23:00:00+00:00,PM10,73.50404924388445,µg/m3,24,2,2,,Insufficient hourly coverage
+Z03,South Gate,2026-12-17 00:00:00+00:00,PM10,73.74537717073694,µg/m3,24,3,3,,Insufficient hourly coverage
+Z03,South Gate,2026-12-16 20:00:00+00:00,PM2.5,38.828061143373304,µg/m3,24,1,1,,Insufficient hourly coverage
+Z03,South Gate,2026-12-17 00:00:00+00:00,PM2.5,39.34896886676643,µg/m3,24,2,2,,Insufficient hourly coverage
+Z03,South Gate,2026-12-17 01:00:00+00:00,PM2.5,40.25265326364008,µg/m3,24,3,3,,Insufficient hourly coverage
+Z03,South Gate,2026-12-16 18:00:00+00:00,SO2,39.73355433344319,µg/m3,24,1,1,,Insufficient hourly coverage
+Z03,South Gate,2026-12-16 23:00:00+00:00,SO2,40.64401657933078,µg/m3,24,2,2,,Insufficient hourly coverage
+Z03,South Gate,2026-12-17 00:00:00+00:00,SO2,40.737181896418534,µg/m3,24,3,3,,Insufficient hourly coverage
+Z04,Jayanagar,2026-12-16 23:00:00+00:00,CO,0.4005944415217164,mg/m3,8,1,1,,Insufficient hourly coverage
+Z04,Jayanagar,2026-12-17 00:00:00+00:00,CO,0.4314897933791912,mg/m3,8,2,2,,Insufficient hourly coverage
+Z04,Jayanagar,2026-12-16 23:00:00+00:00,NO2,18.41042066015351,µg/m3,24,1,1,,Insufficient hourly coverage
+Z04,Jayanagar,2026-12-17 00:00:00+00:00,NO2,19.922164214840553,µg/m3,24,2,2,,Insufficient hourly coverage
+Z04,Jayanagar,2026-12-16 23:00:00+00:00,O3,28.607957685211858,µg/m3,8,1,1,,Insufficient hourly coverage
+Z04,Jayanagar,2026-12-17 00:00:00+00:00,O3,26.80127142007307,µg/m3,8,2,2,,Insufficient hourly coverage
+Z04,Jayanagar,2026-12-16 23:00:00+00:00,PM10,63.38590583390894,µg/m3,24,1,1,,Insufficient hourly coverage
+Z04,Jayanagar,2026-12-17 00:00:00+00:00,PM10,65.94177703320769,µg/m3,24,2,2,,Insufficient hourly coverage
+Z04,Jayanagar,2026-12-17 00:00:00+00:00,PM2.5,44.57901040834389,µg/m3,24,1,1,,Insufficient hourly coverage
+Z04,Jayanagar,2026-12-17 01:00:00+00:00,PM2.5,47.288387381035754,µg/m3,24,2,2,,Insufficient hourly coverage
+Z04,Jayanagar,2026-12-16 23:00:00+00:00,SO2,22.21353997971076,µg/m3,24,1,1,,Insufficient hourly coverage
+Z04,Jayanagar,2026-12-17 00:00:00+00:00,SO2,21.655059078061996,µg/m3,24,2,2,,Insufficient hourly coverage
+Z05,BTM Layout,2026-12-16 23:00:00+00:00,CO,0.602208691642651,mg/m3,8,1,1,,Insufficient hourly coverage
+Z05,BTM Layout,2026-12-17 00:00:00+00:00,CO,0.6041681965620371,mg/m3,8,2,2,,Insufficient hourly coverage
+Z05,BTM Layout,2026-12-16 23:00:00+00:00,NO2,22.342086006885243,µg/m3,24,1,1,,Insufficient hourly coverage
+Z05,BTM Layout,2026-12-17 00:00:00+00:00,NO2,23.12885049666378,µg/m3,24,2,2,,Insufficient hourly coverage
+Z05,BTM Layout,2026-12-16 23:00:00+00:00,O3,22.992990989667522,µg/m3,8,1,1,,Insufficient hourly coverage
+Z05,BTM Layout,2026-12-17 00:00:00+00:00,O3,23.42315904703404,µg/m3,8,2,2,,Insufficient hourly coverage
+Z05,BTM Layout,2026-12-16 23:00:00+00:00,PM10,66.95809971231651,µg/m3,24,1,1,,Insufficient hourly coverage
+Z05,BTM Layout,2026-12-17 00:00:00+00:00,PM10,68.825746226457,µg/m3,24,2,2,,Insufficient hourly coverage
+Z05,BTM Layout,2026-12-17 00:00:00+00:00,PM2.5,43.29178189886614,µg/m3,24,1,1,,Insufficient hourly coverage
+Z05,BTM Layout,2026-12-17 01:00:00+00:00,PM2.5,44.81596673857469,µg/m3,24,2,2,,Insufficient hourly coverage
+Z05,BTM Layout,2026-12-16 23:00:00+00:00,SO2,28.8124658219006,µg/m3,24,1,1,,Insufficient hourly coverage
+Z05,BTM Layout,2026-12-17 00:00:00+00:00,SO2,28.414288519209652,µg/m3,24,2,2,,Insufficient hourly coverage
+Z06,Indiranagar,2026-12-16 23:00:00+00:00,CO,0.4930949038924775,mg/m3,8,1,1,,Insufficient hourly coverage
+Z06,Indiranagar,2026-12-17 00:00:00+00:00,CO,0.5073476821750241,mg/m3,8,2,2,,Insufficient hourly coverage
+Z06,Indiranagar,2026-12-16 23:00:00+00:00,NO2,20.936604388287453,µg/m3,24,1,1,,Insufficient hourly coverage
+Z06,Indiranagar,2026-12-17 00:00:00+00:00,NO2,22.373961646111297,µg/m3,24,2,2,,Insufficient hourly coverage
+Z06,Indiranagar,2026-12-16 23:00:00+00:00,O3,27.54877698659903,µg/m3,8,1,1,,Insufficient hourly coverage
+Z06,Indiranagar,2026-12-17 00:00:00+00:00,O3,26.275084297374406,µg/m3,8,2,2,,Insufficient hourly coverage
+Z06,Indiranagar,2026-12-16 23:00:00+00:00,PM10,64.43251349206645,µg/m3,24,1,1,,Insufficient hourly coverage
+Z06,Indiranagar,2026-12-17 00:00:00+00:00,PM10,68.10432259348302,µg/m3,24,2,2,,Insufficient hourly coverage
+Z06,Indiranagar,2026-12-17 00:00:00+00:00,PM2.5,42.968204404534426,µg/m3,24,1,1,,Insufficient hourly coverage
+Z06,Indiranagar,2026-12-17 01:00:00+00:00,PM2.5,45.35507992852166,µg/m3,24,2,2,,Insufficient hourly coverage
+Z06,Indiranagar,2026-12-16 23:00:00+00:00,SO2,23.573629336677865,µg/m3,24,1,1,,Insufficient hourly coverage
+Z06,Indiranagar,2026-12-17 00:00:00+00:00,SO2,23.103506681866286,µg/m3,24,2,2,,Insufficient hourly coverage
+Z07,HSR Layout,2026-12-16 23:00:00+00:00,CO,0.5320656085138687,mg/m3,8,1,1,,Insufficient hourly coverage
+Z07,HSR Layout,2026-12-17 00:00:00+00:00,CO,0.5345515205256322,mg/m3,8,2,2,,Insufficient hourly coverage
+Z07,HSR Layout,2026-12-16 23:00:00+00:00,NO2,23.549650154081,µg/m3,24,1,1,,Insufficient hourly coverage
+Z07,HSR Layout,2026-12-17 00:00:00+00:00,NO2,24.49429641727489,µg/m3,24,2,2,,Insufficient hourly coverage
+Z07,HSR Layout,2026-12-16 23:00:00+00:00,O3,23.55931898325582,µg/m3,8,1,1,,Insufficient hourly coverage
+Z07,HSR Layout,2026-12-17 00:00:00+00:00,O3,24.141947610095645,µg/m3,8,2,2,,Insufficient hourly coverage
+Z07,HSR Layout,2026-12-16 23:00:00+00:00,PM10,65.3304920856336,µg/m3,24,1,1,,Insufficient hourly coverage
+Z07,HSR Layout,2026-12-17 00:00:00+00:00,PM10,67.5788472434017,µg/m3,24,2,2,,Insufficient hourly coverage
+Z07,HSR Layout,2026-12-17 00:00:00+00:00,PM2.5,44.37606274529348,µg/m3,24,1,1,,Insufficient hourly coverage
+Z07,HSR Layout,2026-12-17 01:00:00+00:00,PM2.5,46.17918164378758,µg/m3,24,2,2,,Insufficient hourly coverage
+Z07,HSR Layout,2026-12-16 23:00:00+00:00,SO2,23.17433176538828,µg/m3,24,1,1,,Insufficient hourly coverage
+Z07,HSR Layout,2026-12-17 00:00:00+00:00,SO2,22.732330756629853,µg/m3,24,2,2,,Insufficient hourly coverage
+Z08,Basavanagudi,2026-12-16 23:00:00+00:00,CO,0.41991456083788425,mg/m3,8,1,1,,Insufficient hourly coverage
+Z08,Basavanagudi,2026-12-17 00:00:00+00:00,CO,0.4480625368479067,mg/m3,8,2,2,,Insufficient hourly coverage
+Z08,Basavanagudi,2026-12-16 23:00:00+00:00,NO2,19.232782773143732,µg/m3,24,1,1,,Insufficient hourly coverage
+Z08,Basavanagudi,2026-12-17 00:00:00+00:00,NO2,20.770954863053774,µg/m3,24,2,2,,Insufficient hourly coverage
+Z08,Basavanagudi,2026-12-16 23:00:00+00:00,O3,28.745229384971907,µg/m3,8,1,1,,Insufficient hourly coverage
+Z08,Basavanagudi,2026-12-17 00:00:00+00:00,O3,27.15743017317381,µg/m3,8,2,2,,Insufficient hourly coverage
+Z08,Basavanagudi,2026-12-16 23:00:00+00:00,PM10,62.88034932578479,µg/m3,24,1,1,,Insufficient hourly coverage
+Z08,Basavanagudi,2026-12-17 00:00:00+00:00,PM10,66.80092525587743,µg/m3,24,2,2,,Insufficient hourly coverage
+Z08,Basavanagudi,2026-12-17 00:00:00+00:00,PM2.5,42.741228565714124,µg/m3,24,1,1,,Insufficient hourly coverage
+Z08,Basavanagudi,2026-12-17 01:00:00+00:00,PM2.5,45.80340913626302,µg/m3,24,2,2,,Insufficient hourly coverage
+Z08,Basavanagudi,2026-12-16 23:00:00+00:00,SO2,22.921363918251792,µg/m3,24,1,1,,Insufficient hourly coverage
+Z08,Basavanagudi,2026-12-17 00:00:00+00:00,SO2,22.38612561075776,µg/m3,24,2,2,,Insufficient hourly coverage
+Z09,Koramangala,2026-12-17 00:00:00+00:00,CO,0.5301572637068549,mg/m3,8,1,1,,Insufficient hourly coverage
+Z09,Koramangala,2026-12-17 00:00:00+00:00,NO2,25.24708264361732,µg/m3,24,1,1,,Insufficient hourly coverage
+Z09,Koramangala,2026-12-17 00:00:00+00:00,O3,24.85413411322693,µg/m3,8,1,1,,Insufficient hourly coverage
+Z09,Koramangala,2026-12-17 00:00:00+00:00,PM10,70.14693462446027,µg/m3,24,1,1,,Insufficient hourly coverage
+Z09,Koramangala,2026-12-17 01:00:00+00:00,PM2.5,52.23029492364468,µg/m3,24,1,1,,Insufficient hourly coverage
+Z09,Koramangala,2026-12-17 00:00:00+00:00,SO2,22.087546710770667,µg/m3,24,1,1,,Insufficient hourly coverage
+Z10,JP Nagar,2026-12-17 00:00:00+00:00,CO,0.6132324432388297,mg/m3,8,1,1,,Insufficient hourly coverage
+Z10,JP Nagar,2026-12-17 00:00:00+00:00,NO2,20.416117046894115,µg/m3,24,1,1,,Insufficient hourly coverage
+Z10,JP Nagar,2026-12-17 00:00:00+00:00,O3,23.39799860122571,µg/m3,8,1,1,,Insufficient hourly coverage
+Z10,JP Nagar,2026-12-17 00:00:00+00:00,PM10,69.83548926717653,µg/m3,24,1,1,,Insufficient hourly coverage
+Z10,JP Nagar,2026-12-17 01:00:00+00:00,PM2.5,44.24731729816686,µg/m3,24,1,1,,Insufficient hourly coverage
+Z10,JP Nagar,2026-12-17 00:00:00+00:00,SO2,31.610867983219304,µg/m3,24,1,1,,Insufficient hourly coverage
+Z11,Malleshwaram,2026-12-17 00:00:00+00:00,CO,0.506331427567804,mg/m3,8,1,1,,Insufficient hourly coverage
+Z11,Malleshwaram,2026-12-17 00:00:00+00:00,NO2,23.745303209381923,µg/m3,24,1,1,,Insufficient hourly coverage
+Z11,Malleshwaram,2026-12-17 00:00:00+00:00,O3,25.861268973874296,µg/m3,8,1,1,,Insufficient hourly coverage
+Z11,Malleshwaram,2026-12-17 00:00:00+00:00,PM10,73.57480886408685,µg/m3,24,1,1,,Insufficient hourly coverage
+Z11,Malleshwaram,2026-12-17 01:00:00+00:00,PM2.5,42.739530134380175,µg/m3,24,1,1,,Insufficient hourly coverage
+Z11,Malleshwaram,2026-12-17 00:00:00+00:00,SO2,21.969473227711426,µg/m3,24,1,1,,Insufficient hourly coverage
+Z12,Rajajinagar,2026-12-17 00:00:00+00:00,CO,0.4922271347361557,mg/m3,8,1,1,,Insufficient hourly coverage
+Z12,Rajajinagar,2026-12-17 00:00:00+00:00,NO2,22.991739788277776,µg/m3,24,1,1,,Insufficient hourly coverage
+Z12,Rajajinagar,2026-12-17 00:00:00+00:00,O3,26.093898855388787,µg/m3,8,1,1,,Insufficient hourly coverage
+Z12,Rajajinagar,2026-12-17 00:00:00+00:00,PM10,72.63888053156757,µg/m3,24,1,1,,Insufficient hourly coverage
+Z12,Rajajinagar,2026-12-17 01:00:00+00:00,PM2.5,43.17085899909356,µg/m3,24,1,1,,Insufficient hourly coverage
+Z12,Rajajinagar,2026-12-17 00:00:00+00:00,SO2,21.98626013649848,µg/m3,24,1,1,,Insufficient hourly coverage
+Z13,Yeshwanthpur,2026-12-17 00:00:00+00:00,CO,0.5087199695429132,mg/m3,8,1,1,,Insufficient hourly coverage
+Z13,Yeshwanthpur,2026-12-17 00:00:00+00:00,NO2,23.72466367513097,µg/m3,24,1,1,,Insufficient hourly coverage
+Z13,Yeshwanthpur,2026-12-17 00:00:00+00:00,O3,25.580946279885758,µg/m3,8,1,1,,Insufficient hourly coverage
+Z13,Yeshwanthpur,2026-12-17 00:00:00+00:00,PM10,73.56204632265094,µg/m3,24,1,1,,Insufficient hourly coverage
+Z13,Yeshwanthpur,2026-12-17 01:00:00+00:00,PM2.5,42.307690134577534,µg/m3,24,1,1,,Insufficient hourly coverage
+Z13,Yeshwanthpur,2026-12-17 00:00:00+00:00,SO2,18.78501474231469,µg/m3,24,1,1,,Insufficient hourly coverage
+Z14,Hebbal,2026-12-17 00:00:00+00:00,CO,0.5364895915536296,mg/m3,8,1,1,,Insufficient hourly coverage
+Z14,Hebbal,2026-12-17 00:00:00+00:00,NO2,25.167212376076588,µg/m3,24,1,1,,Insufficient hourly coverage
+Z14,Hebbal,2026-12-17 00:00:00+00:00,O3,25.151960248609583,µg/m3,8,1,1,,Insufficient hourly coverage
+Z14,Hebbal,2026-12-17 00:00:00+00:00,PM10,76.45615783689647,µg/m3,24,1,1,,Insufficient hourly coverage
+Z14,Hebbal,2026-12-17 01:00:00+00:00,PM2.5,38.634737128966215,µg/m3,24,1,1,,Insufficient hourly coverage
+Z14,Hebbal,2026-12-17 00:00:00+00:00,SO2,23.378147414629147,µg/m3,24,1,1,,Insufficient hourly coverage
+Z15,Yelahanka,2026-12-17 00:00:00+00:00,CO,0.5190361401434359,mg/m3,8,1,1,,Insufficient hourly coverage
+Z15,Yelahanka,2026-12-17 00:00:00+00:00,NO2,23.958626104428586,µg/m3,24,1,1,,Insufficient hourly coverage
+Z15,Yelahanka,2026-12-17 00:00:00+00:00,O3,25.48898974039813,µg/m3,8,1,1,,Insufficient hourly coverage
+Z15,Yelahanka,2026-12-17 00:00:00+00:00,PM10,73.37334327824549,µg/m3,24,1,1,,Insufficient hourly coverage
+Z15,Yelahanka,2026-12-17 01:00:00+00:00,PM2.5,43.234254465383295,µg/m3,24,1,1,,Insufficient hourly coverage
+Z15,Yelahanka,2026-12-17 00:00:00+00:00,SO2,21.637060083046624,µg/m3,24,1,1,,Insufficient hourly coverage
+Z16,RT Nagar,2026-12-17 00:00:00+00:00,CO,0.5345404500779651,mg/m3,8,1,1,,Insufficient hourly coverage
+Z16,RT Nagar,2026-12-17 00:00:00+00:00,NO2,25.09601056148547,µg/m3,24,1,1,,Insufficient hourly coverage
+Z16,RT Nagar,2026-12-17 00:00:00+00:00,O3,25.19276562163477,µg/m3,8,1,1,,Insufficient hourly coverage
+Z16,RT Nagar,2026-12-17 00:00:00+00:00,PM10,76.27475940528835,µg/m3,24,1,1,,Insufficient hourly coverage
+Z16,RT Nagar,2026-12-17 01:00:00+00:00,PM2.5,39.05801813027311,µg/m3,24,1,1,,Insufficient hourly coverage
+Z16,RT Nagar,2026-12-17 00:00:00+00:00,SO2,23.418823124344527,µg/m3,24,1,1,,Insufficient hourly coverage
+Z17,Sadashivanagar,2026-12-17 00:00:00+00:00,CO,0.5172413080202454,mg/m3,8,1,1,,Insufficient hourly coverage
+Z17,Sadashivanagar,2026-12-17 00:00:00+00:00,NO2,24.21616431196923,µg/m3,24,1,1,,Insufficient hourly coverage
+Z17,Sadashivanagar,2026-12-17 00:00:00+00:00,O3,25.580997558607695,µg/m3,8,1,1,,Insufficient hourly coverage
+Z17,Sadashivanagar,2026-12-17 00:00:00+00:00,PM10,74.38684839373171,µg/m3,24,1,1,,Insufficient hourly coverage
+Z17,Sadashivanagar,2026-12-17 01:00:00+00:00,PM2.5,42.05298336335616,µg/m3,24,1,1,,Insufficient hourly coverage
+Z17,Sadashivanagar,2026-12-17 00:00:00+00:00,SO2,22.58001023448309,µg/m3,24,1,1,,Insufficient hourly coverage
+Z18,Vijayanagar,2026-12-17 00:00:00+00:00,CO,0.4621468768559639,mg/m3,8,1,1,,Insufficient hourly coverage
+Z18,Vijayanagar,2026-12-17 00:00:00+00:00,NO2,22.162132416769214,µg/m3,24,1,1,,Insufficient hourly coverage
+Z18,Vijayanagar,2026-12-17 00:00:00+00:00,O3,27.430145599999257,µg/m3,8,1,1,,Insufficient hourly coverage
+Z18,Vijayanagar,2026-12-17 00:00:00+00:00,PM10,72.09847591682093,µg/m3,24,1,1,,Insufficient hourly coverage
+Z18,Vijayanagar,2026-12-17 01:00:00+00:00,PM2.5,40.98962303193245,µg/m3,24,1,1,,Insufficient hourly coverage
+Z18,Vijayanagar,2026-12-17 00:00:00+00:00,SO2,23.419663082532143,µg/m3,24,1,1,,Insufficient hourly coverage
+Z19,Banashankari,2026-12-17 00:00:00+00:00,CO,0.48334607807200924,mg/m3,8,1,1,,Insufficient hourly coverage
+Z19,Banashankari,2026-12-17 00:00:00+00:00,NO2,21.67404000736598,µg/m3,24,1,1,,Insufficient hourly coverage
+Z19,Banashankari,2026-12-17 00:00:00+00:00,O3,26.349906713573947,µg/m3,8,1,1,,Insufficient hourly coverage
+Z19,Banashankari,2026-12-17 00:00:00+00:00,PM10,70.47521916853957,µg/m3,24,1,1,,Insufficient hourly coverage
+Z19,Banashankari,2026-12-17 01:00:00+00:00,PM2.5,43.91667635707543,µg/m3,24,1,1,,Insufficient hourly coverage
+Z19,Banashankari,2026-12-17 00:00:00+00:00,SO2,24.64719077821104,µg/m3,24,1,1,,Insufficient hourly coverage
+Z20,Kengeri,2026-12-17 00:00:00+00:00,CO,0.4997695953749737,mg/m3,8,1,1,,Insufficient hourly coverage
+Z20,Kengeri,2026-12-17 00:00:00+00:00,NO2,22.32815474163007,µg/m3,24,1,1,,Insufficient hourly coverage
+Z20,Kengeri,2026-12-17 00:00:00+00:00,O3,25.8102616806805,µg/m3,8,1,1,,Insufficient hourly coverage
+Z20,Kengeri,2026-12-17 00:00:00+00:00,PM10,71.30151482460211,µg/m3,24,1,1,,Insufficient hourly coverage
+Z20,Kengeri,2026-12-17 01:00:00+00:00,PM2.5,43.80144775096806,µg/m3,24,1,1,,Insufficient hourly coverage
+Z20,Kengeri,2026-12-17 00:00:00+00:00,SO2,23.25847351569758,µg/m3,24,1,1,,Insufficient hourly coverage
+Z21,Electronic City,2026-12-17 00:00:00+00:00,CO,0.5431067715490664,mg/m3,8,1,1,,Insufficient hourly coverage
+Z21,Electronic City,2026-12-17 00:00:00+00:00,NO2,22.804671235311258,µg/m3,24,1,1,,Insufficient hourly coverage
+Z21,Electronic City,2026-12-17 00:00:00+00:00,O3,23.761418793977153,µg/m3,8,1,1,,Insufficient hourly coverage
+Z21,Electronic City,2026-12-17 00:00:00+00:00,PM10,70.6835923182554,µg/m3,24,1,1,,Insufficient hourly coverage
+Z21,Electronic City,2026-12-17 01:00:00+00:00,PM2.5,46.58797354931669,µg/m3,24,1,1,,Insufficient hourly coverage
+Z21,Electronic City,2026-12-17 00:00:00+00:00,SO2,25.754817263360128,µg/m3,24,1,1,,Insufficient hourly coverage
+Z22,Bommanahalli,2026-12-17 00:00:00+00:00,CO,0.5415612127763016,mg/m3,8,1,1,,Insufficient hourly coverage
+Z22,Bommanahalli,2026-12-17 00:00:00+00:00,NO2,27.0830135790236,µg/m3,24,1,1,,Insufficient hourly coverage
+Z22,Bommanahalli,2026-12-17 00:00:00+00:00,O3,24.81979177364197,µg/m3,8,1,1,,Insufficient hourly coverage
+Z22,Bommanahalli,2026-12-17 00:00:00+00:00,PM10,69.04242624780451,µg/m3,24,1,1,,Insufficient hourly coverage
+Z22,Bommanahalli,2026-12-17 01:00:00+00:00,PM2.5,47.30533352402631,µg/m3,24,1,1,,Insufficient hourly coverage
+Z22,Bommanahalli,2026-12-17 00:00:00+00:00,SO2,21.423235387316023,µg/m3,24,1,1,,Insufficient hourly coverage
+Z23,Whitefield,2026-12-17 00:00:00+00:00,CO,0.5285474013152341,mg/m3,8,1,1,,Insufficient hourly coverage
+Z23,Whitefield,2026-12-17 00:00:00+00:00,NO2,23.424678010128634,µg/m3,24,1,1,,Insufficient hourly coverage
+Z23,Whitefield,2026-12-17 00:00:00+00:00,O3,24.71245924012881,µg/m3,8,1,1,,Insufficient hourly coverage
+Z23,Whitefield,2026-12-17 00:00:00+00:00,PM10,71.50526262024961,µg/m3,24,1,1,,Insufficient hourly coverage
+Z23,Whitefield,2026-12-17 01:00:00+00:00,PM2.5,46.36868536603269,µg/m3,24,1,1,,Insufficient hourly coverage
+Z23,Whitefield,2026-12-17 00:00:00+00:00,SO2,25.046573061479492,µg/m3,24,1,1,,Insufficient hourly coverage
+Z24,Marathahalli,2026-12-17 00:00:00+00:00,CO,0.5291237030079907,mg/m3,8,1,1,,Insufficient hourly coverage
+Z24,Marathahalli,2026-12-17 00:00:00+00:00,NO2,23.699848645249364,µg/m3,24,1,1,,Insufficient hourly coverage
+Z24,Marathahalli,2026-12-17 00:00:00+00:00,O3,24.73082226989905,µg/m3,8,1,1,,Insufficient hourly coverage
+Z24,Marathahalli,2026-12-17 00:00:00+00:00,PM10,71.29752891817985,µg/m3,24,1,1,,Insufficient hourly coverage
+Z24,Marathahalli,2026-12-17 01:00:00+00:00,PM2.5,47.04342361800389,µg/m3,24,1,1,,Insufficient hourly coverage
+Z24,Marathahalli,2026-12-17 00:00:00+00:00,SO2,22.912182941622003,µg/m3,24,1,1,,Insufficient hourly coverage
+Z25,Bellandur,2026-12-17 00:00:00+00:00,CO,0.5325478231506755,mg/m3,8,1,1,,Insufficient hourly coverage
+Z25,Bellandur,2026-12-17 00:00:00+00:00,NO2,24.033355589899866,µg/m3,24,1,1,,Insufficient hourly coverage
+Z25,Bellandur,2026-12-17 00:00:00+00:00,O3,24.674577006940066,µg/m3,8,1,1,,Insufficient hourly coverage
+Z25,Bellandur,2026-12-17 00:00:00+00:00,PM10,70.8075839955989,µg/m3,24,1,1,,Insufficient hourly coverage
+Z25,Bellandur,2026-12-17 01:00:00+00:00,PM2.5,47.678131074609084,µg/m3,24,1,1,,Insufficient hourly coverage
+Z25,Bellandur,2026-12-17 00:00:00+00:00,SO2,22.95494639779416,µg/m3,24,1,1,,Insufficient hourly coverage
+Z26,Mahadevapura,2026-12-17 00:00:00+00:00,CO,0.5261941280237195,mg/m3,8,1,1,,Insufficient hourly coverage
+Z26,Mahadevapura,2026-12-17 00:00:00+00:00,NO2,23.642255956932644,µg/m3,24,1,1,,Insufficient hourly coverage
+Z26,Mahadevapura,2026-12-17 00:00:00+00:00,O3,24.84086685380929,µg/m3,8,1,1,,Insufficient hourly coverage
+Z26,Mahadevapura,2026-12-17 00:00:00+00:00,PM10,71.73479295084408,µg/m3,24,1,1,,Insufficient hourly coverage
+Z26,Mahadevapura,2026-12-17 01:00:00+00:00,PM2.5,46.501657110556025,µg/m3,24,1,1,,Insufficient hourly coverage
+Z26,Mahadevapura,2026-12-17 00:00:00+00:00,SO2,22.760692366210485,µg/m3,24,1,1,,Insufficient hourly coverage
+Z27,KR Puram,2026-12-17 00:00:00+00:00,CO,0.5221748478172278,mg/m3,8,1,1,,Insufficient hourly coverage
+Z27,KR Puram,2026-12-17 00:00:00+00:00,NO2,23.970149460252095,µg/m3,24,1,1,,Insufficient hourly coverage
+Z27,KR Puram,2026-12-17 00:00:00+00:00,O3,25.3986822676245,µg/m3,8,1,1,,Insufficient hourly coverage
+Z27,KR Puram,2026-12-17 00:00:00+00:00,PM10,71.94270867464404,µg/m3,24,1,1,,Insufficient hourly coverage
+Z27,KR Puram,2026-12-17 01:00:00+00:00,PM2.5,46.14114666404848,µg/m3,24,1,1,,Insufficient hourly coverage
+Z27,KR Puram,2026-12-17 00:00:00+00:00,SO2,22.695600943452458,µg/m3,24,1,1,,Insufficient hourly coverage
+Z28,Domlur,2026-12-17 00:00:00+00:00,CO,0.5233776333071447,mg/m3,8,1,1,,Insufficient hourly coverage
+Z28,Domlur,2026-12-17 00:00:00+00:00,NO2,24.015336781973744,µg/m3,24,1,1,,Insufficient hourly coverage
+Z28,Domlur,2026-12-17 00:00:00+00:00,O3,24.940181508947465,µg/m3,8,1,1,,Insufficient hourly coverage
+Z28,Domlur,2026-12-17 00:00:00+00:00,PM10,71.25114435541049,µg/m3,24,1,1,,Insufficient hourly coverage
+Z28,Domlur,2026-12-17 01:00:00+00:00,PM2.5,49.14872817820331,µg/m3,24,1,1,,Insufficient hourly coverage
+Z28,Domlur,2026-12-17 00:00:00+00:00,SO2,22.59255154107163,µg/m3,24,1,1,,Insufficient hourly coverage
+Z29,Ulsoor,2026-12-17 00:00:00+00:00,CO,0.5162658200916199,mg/m3,8,1,1,,Insufficient hourly coverage
+Z29,Ulsoor,2026-12-17 00:00:00+00:00,NO2,23.695471557530634,µg/m3,24,1,1,,Insufficient hourly coverage
+Z29,Ulsoor,2026-12-17 00:00:00+00:00,O3,25.13694072488876,µg/m3,8,1,1,,Insufficient hourly coverage
+Z29,Ulsoor,2026-12-17 00:00:00+00:00,PM10,72.1338379849369,µg/m3,24,1,1,,Insufficient hourly coverage
+Z29,Ulsoor,2026-12-17 01:00:00+00:00,PM2.5,47.56163837425687,µg/m3,24,1,1,,Insufficient hourly coverage
+Z29,Ulsoor,2026-12-17 00:00:00+00:00,SO2,22.528245360436877,µg/m3,24,1,1,,Insufficient hourly coverage
+Z30,Shivajinagar,2026-12-17 00:00:00+00:00,CO,0.5125289101097021,mg/m3,8,1,1,,Insufficient hourly coverage
+Z30,Shivajinagar,2026-12-17 00:00:00+00:00,NO2,23.61459891431814,µg/m3,24,1,1,,Insufficient hourly coverage
+Z30,Shivajinagar,2026-12-17 00:00:00+00:00,O3,25.26578177570558,µg/m3,8,1,1,,Insufficient hourly coverage
+Z30,Shivajinagar,2026-12-17 00:00:00+00:00,PM10,72.5071711276326,µg/m3,24,1,1,,Insufficient hourly coverage
+Z30,Shivajinagar,2026-12-17 01:00:00+00:00,PM2.5,46.656153264641425,µg/m3,24,1,1,,Insufficient hourly coverage
+Z30,Shivajinagar,2026-12-17 00:00:00+00:00,SO2,22.489472492217836,µg/m3,24,1,1,,Insufficient hourly coverage
+Z31,MG Road,2026-12-17 00:00:00+00:00,CO,0.5101079558930641,mg/m3,8,1,1,,Insufficient hourly coverage
+Z31,MG Road,2026-12-17 00:00:00+00:00,NO2,23.547842383967847,µg/m3,24,1,1,,Insufficient hourly coverage
+Z31,MG Road,2026-12-17 00:00:00+00:00,O3,25.24546672683875,µg/m3,8,1,1,,Insufficient hourly coverage
+Z31,MG Road,2026-12-17 00:00:00+00:00,PM10,72.08747451960826,µg/m3,24,1,1,,Insufficient hourly coverage
+Z31,MG Road,2026-12-17 01:00:00+00:00,PM2.5,48.14118233211236,µg/m3,24,1,1,,Insufficient hourly coverage
+Z31,MG Road,2026-12-17 00:00:00+00:00,SO2,22.368583752474407,µg/m3,24,1,1,,Insufficient hourly coverage
+Z32,Richmond Town,2026-12-17 00:00:00+00:00,CO,0.5020885204606654,mg/m3,8,1,1,,Insufficient hourly coverage
+Z32,Richmond Town,2026-12-17 00:00:00+00:00,NO2,23.462344339739367,µg/m3,24,1,1,,Insufficient hourly coverage
+Z32,Richmond Town,2026-12-17 00:00:00+00:00,O3,25.260296515639304,µg/m3,8,1,1,,Insufficient hourly coverage
+Z32,Richmond Town,2026-12-17 00:00:00+00:00,PM10,71.89721613366305,µg/m3,24,1,1,,Insufficient hourly coverage
+Z32,Richmond Town,2026-12-17 01:00:00+00:00,PM2.5,50.21450773524461,µg/m3,24,1,1,,Insufficient hourly coverage
+Z32,Richmond Town,2026-12-17 00:00:00+00:00,SO2,21.871953671307896,µg/m3,24,1,1,,Insufficient hourly coverage
+Z33,Lalbagh,2026-12-17 00:00:00+00:00,CO,0.4790493322845362,mg/m3,8,1,1,,Insufficient hourly coverage
+Z33,Lalbagh,2026-12-17 00:00:00+00:00,NO2,23.278476423735846,µg/m3,24,1,1,,Insufficient hourly coverage
+Z33,Lalbagh,2026-12-17 00:00:00+00:00,O3,25.47976992796736,µg/m3,8,1,1,,Insufficient hourly coverage
+Z33,Lalbagh,2026-12-17 00:00:00+00:00,PM10,72.26831481519591,µg/m3,24,1,1,,Insufficient hourly coverage
+Z33,Lalbagh,2026-12-17 01:00:00+00:00,PM2.5,51.11943000719768,µg/m3,24,1,1,,Insufficient hourly coverage
+Z33,Lalbagh,2026-12-17 00:00:00+00:00,SO2,20.514846521796247,µg/m3,24,1,1,,Insufficient hourly coverage
+Z34,Wilson Garden,2026-12-17 00:00:00+00:00,CO,0.48577730205876096,mg/m3,8,1,1,,Insufficient hourly coverage
+Z34,Wilson Garden,2026-12-17 00:00:00+00:00,NO2,23.712975037552148,µg/m3,24,1,1,,Insufficient hourly coverage
+Z34,Wilson Garden,2026-12-17 00:00:00+00:00,O3,25.228419818929563,µg/m3,8,1,1,,Insufficient hourly coverage
+Z34,Wilson Garden,2026-12-17 00:00:00+00:00,PM10,72.57555640990282,µg/m3,24,1,1,,Insufficient hourly coverage
+Z34,Wilson Garden,2026-12-17 01:00:00+00:00,PM2.5,53.25383129345283,µg/m3,24,1,1,,Insufficient hourly coverage
+Z34,Wilson Garden,2026-12-17 00:00:00+00:00,SO2,20.096276741196803,µg/m3,24,1,1,,Insufficient hourly coverage
+Z35,Majestic,2026-12-17 00:00:00+00:00,CO,0.4915382345825731,mg/m3,8,1,1,,Insufficient hourly coverage
+Z35,Majestic,2026-12-17 00:00:00+00:00,NO2,22.94456672590146,µg/m3,24,1,1,,Insufficient hourly coverage
+Z35,Majestic,2026-12-17 00:00:00+00:00,O3,25.985724258670874,µg/m3,8,1,1,,Insufficient hourly coverage
+Z35,Majestic,2026-12-17 00:00:00+00:00,PM10,72.21194239971945,µg/m3,24,1,1,,Insufficient hourly coverage
+Z35,Majestic,2026-12-17 01:00:00+00:00,PM2.5,45.30801689427268,µg/m3,24,1,1,,Insufficient hourly coverage
+Z35,Majestic,2026-12-17 00:00:00+00:00,SO2,22.624108718668328,µg/m3,24,1,1,,Insufficient hourly coverage
+Z36,Frazer Town,2026-12-17 00:00:00+00:00,CO,0.5183666859949215,mg/m3,8,1,1,,Insufficient hourly coverage
+Z36,Frazer Town,2026-12-17 00:00:00+00:00,NO2,23.81892785018838,µg/m3,24,1,1,,Insufficient hourly coverage
+Z36,Frazer Town,2026-12-17 00:00:00+00:00,O3,25.18080376438855,µg/m3,8,1,1,,Insufficient hourly coverage
+Z36,Frazer Town,2026-12-17 00:00:00+00:00,PM10,73.04625780969523,µg/m3,24,1,1,,Insufficient hourly coverage
+Z36,Frazer Town,2026-12-17 01:00:00+00:00,PM2.5,45.24622335855682,µg/m3,24,1,1,,Insufficient hourly coverage
+Z36,Frazer Town,2026-12-17 00:00:00+00:00,SO2,22.621277097582546,µg/m3,24,1,1,,Insufficient hourly coverage
+Z37,Banaswadi,2026-12-17 00:00:00+00:00,CO,0.5204364061018272,mg/m3,8,1,1,,Insufficient hourly coverage
+Z37,Banaswadi,2026-12-17 00:00:00+00:00,NO2,24.04609892956739,µg/m3,24,1,1,,Insufficient hourly coverage
+Z37,Banaswadi,2026-12-17 00:00:00+00:00,O3,25.424734158105824,µg/m3,8,1,1,,Insufficient hourly coverage
+Z37,Banaswadi,2026-12-17 00:00:00+00:00,PM10,72.58950013073064,µg/m3,24,1,1,,Insufficient hourly coverage
+Z37,Banaswadi,2026-12-17 01:00:00+00:00,PM2.5,45.4892384975617,µg/m3,24,1,1,,Insufficient hourly coverage
+Z37,Banaswadi,2026-12-17 00:00:00+00:00,SO2,22.61836613818337,µg/m3,24,1,1,,Insufficient hourly coverage
+Z38,Kalyan Nagar,2026-12-17 00:00:00+00:00,CO,0.5210410315866393,mg/m3,8,1,1,,Insufficient hourly coverage
+Z38,Kalyan Nagar,2026-12-17 00:00:00+00:00,NO2,24.117193764572452,µg/m3,24,1,1,,Insufficient hourly coverage
+Z38,Kalyan Nagar,2026-12-17 00:00:00+00:00,O3,25.426956842813365,µg/m3,8,1,1,,Insufficient hourly coverage
+Z38,Kalyan Nagar,2026-12-17 00:00:00+00:00,PM10,73.10336864167607,µg/m3,24,1,1,,Insufficient hourly coverage
+Z38,Kalyan Nagar,2026-12-17 01:00:00+00:00,PM2.5,44.54459320188518,µg/m3,24,1,1,,Insufficient hourly coverage
+Z38,Kalyan Nagar,2026-12-17 00:00:00+00:00,SO2,22.59847341979289,µg/m3,24,1,1,,Insufficient hourly coverage
+Z39,HBR Layout,2026-12-17 00:00:00+00:00,CO,0.524708149262101,mg/m3,8,1,1,,Insufficient hourly coverage
+Z39,HBR Layout,2026-12-17 00:00:00+00:00,NO2,24.394647261388418,µg/m3,24,1,1,,Insufficient hourly coverage
+Z39,HBR Layout,2026-12-17 00:00:00+00:00,O3,25.374895046636382,µg/m3,8,1,1,,Insufficient hourly coverage
+Z39,HBR Layout,2026-12-17 00:00:00+00:00,PM10,74.23997235099766,µg/m3,24,1,1,,Insufficient hourly coverage
+Z39,HBR Layout,2026-12-17 01:00:00+00:00,PM2.5,42.527633512284474,µg/m3,24,1,1,,Insufficient hourly coverage
+Z39,HBR Layout,2026-12-17 00:00:00+00:00,SO2,22.702762572275674,µg/m3,24,1,1,,Insufficient hourly coverage
+Z40,Peenya,2026-12-17 00:00:00+00:00,CO,0.5028947622572033,mg/m3,8,1,1,,Insufficient hourly coverage
+Z40,Peenya,2026-12-17 00:00:00+00:00,NO2,23.54619446700368,µg/m3,24,1,1,,Insufficient hourly coverage
+Z40,Peenya,2026-12-17 00:00:00+00:00,O3,25.18315015682362,µg/m3,8,1,1,,Insufficient hourly coverage
+Z40,Peenya,2026-12-17 00:00:00+00:00,PM10,72.93196413598174,µg/m3,24,1,1,,Insufficient hourly coverage
+Z40,Peenya,2026-12-17 01:00:00+00:00,PM2.5,42.87424992279139,µg/m3,24,1,1,,Insufficient hourly coverage
+Z40,Peenya,2026-12-17 00:00:00+00:00,SO2,12.870316055563205,µg/m3,24,1,1,,Insufficient hourly coverage
+Z41,Jalahalli,2026-12-17 00:00:00+00:00,CO,0.5123797176006137,mg/m3,8,1,1,,Insufficient hourly coverage
+Z41,Jalahalli,2026-12-17 00:00:00+00:00,NO2,23.806746539124322,µg/m3,24,1,1,,Insufficient hourly coverage
+Z41,Jalahalli,2026-12-17 00:00:00+00:00,O3,25.497969568409456,µg/m3,8,1,1,,Insufficient hourly coverage
+Z41,Jalahalli,2026-12-17 00:00:00+00:00,PM10,73.65350520099302,µg/m3,24,1,1,,Insufficient hourly coverage
+Z41,Jalahalli,2026-12-17 01:00:00+00:00,PM2.5,42.30432630854156,µg/m3,24,1,1,,Insufficient hourly coverage
+Z41,Jalahalli,2026-12-17 00:00:00+00:00,SO2,18.869317269614573,µg/m3,24,1,1,,Insufficient hourly coverage
+Z42,Mathikere,2026-12-17 00:00:00+00:00,CO,0.5243286183040817,mg/m3,8,1,1,,Insufficient hourly coverage
+Z42,Mathikere,2026-12-17 00:00:00+00:00,NO2,24.489280844375653,µg/m3,24,1,1,,Insufficient hourly coverage
+Z42,Mathikere,2026-12-17 00:00:00+00:00,O3,25.415230754092466,µg/m3,8,1,1,,Insufficient hourly coverage
+Z42,Mathikere,2026-12-17 00:00:00+00:00,PM10,75.24139410311389,µg/m3,24,1,1,,Insufficient hourly coverage
+Z42,Mathikere,2026-12-17 01:00:00+00:00,PM2.5,40.244037052332985,µg/m3,24,1,1,,Insufficient hourly coverage
+Z42,Mathikere,2026-12-17 00:00:00+00:00,SO2,21.931446335608566,µg/m3,24,1,1,,Insufficient hourly coverage
+Z43,Sanjay Nagar,2026-12-17 00:00:00+00:00,CO,0.5347564191627424,mg/m3,8,1,1,,Insufficient hourly coverage
+Z43,Sanjay Nagar,2026-12-17 00:00:00+00:00,NO2,25.062915671208366,µg/m3,24,1,1,,Insufficient hourly coverage
+Z43,Sanjay Nagar,2026-12-17 00:00:00+00:00,O3,25.198592366471434,µg/m3,8,1,1,,Insufficient hourly coverage
+Z43,Sanjay Nagar,2026-12-17 00:00:00+00:00,PM10,76.44044774283496,µg/m3,24,1,1,,Insufficient hourly coverage
+Z43,Sanjay Nagar,2026-12-17 01:00:00+00:00,PM2.5,38.436537759937146,µg/m3,24,1,1,,Insufficient hourly coverage
+Z43,Sanjay Nagar,2026-12-17 00:00:00+00:00,SO2,22.932283229242923,µg/m3,24,1,1,,Insufficient hourly coverage
+Z44,Vidyaranyapura,2026-12-17 00:00:00+00:00,CO,0.5174140939145645,mg/m3,8,1,1,,Insufficient hourly coverage
+Z44,Vidyaranyapura,2026-12-17 00:00:00+00:00,NO2,23.95124782739124,µg/m3,24,1,1,,Insufficient hourly coverage
+Z44,Vidyaranyapura,2026-12-17 00:00:00+00:00,O3,25.493114792089155,µg/m3,8,1,1,,Insufficient hourly coverage
+Z44,Vidyaranyapura,2026-12-17 00:00:00+00:00,PM10,73.69117550913195,µg/m3,24,1,1,,Insufficient hourly coverage
+Z44,Vidyaranyapura,2026-12-17 01:00:00+00:00,PM2.5,42.5334460099707,µg/m3,24,1,1,,Insufficient hourly coverage
+Z44,Vidyaranyapura,2026-12-17 00:00:00+00:00,SO2,20.736079208494946,µg/m3,24,1,1,,Insufficient hourly coverage
+Z45,Nagarbhavi,2026-12-17 00:00:00+00:00,CO,0.47170899678593997,mg/m3,8,1,1,,Insufficient hourly coverage
+Z45,Nagarbhavi,2026-12-17 00:00:00+00:00,NO2,22.193393525446993,µg/m3,24,1,1,,Insufficient hourly coverage
+Z45,Nagarbhavi,2026-12-17 00:00:00+00:00,O3,26.98958384164418,µg/m3,8,1,1,,Insufficient hourly coverage
+Z45,Nagarbhavi,2026-12-17 00:00:00+00:00,PM10,71.84120012465849,µg/m3,24,1,1,,Insufficient hourly coverage
+Z45,Nagarbhavi,2026-12-17 01:00:00+00:00,PM2.5,41.663411653277336,µg/m3,24,1,1,,Insufficient hourly coverage
+Z45,Nagarbhavi,2026-12-17 00:00:00+00:00,SO2,23.143154111689242,µg/m3,24,1,1,,Insufficient hourly coverage
+Z46,Rajarajeshwari Nagar,2026-12-17 00:00:00+00:00,CO,0.4811312057520479,mg/m3,8,1,1,,Insufficient hourly coverage
+Z46,Rajarajeshwari Nagar,2026-12-17 00:00:00+00:00,NO2,21.950934051748312,µg/m3,24,1,1,,Insufficient hourly coverage
+Z46,Rajarajeshwari Nagar,2026-12-17 00:00:00+00:00,O3,26.660582859475127,µg/m3,8,1,1,,Insufficient hourly coverage
+Z46,Rajarajeshwari Nagar,2026-12-17 00:00:00+00:00,PM10,71.2224101317929,µg/m3,24,1,1,,Insufficient hourly coverage
+Z46,Rajarajeshwari Nagar,2026-12-17 01:00:00+00:00,PM2.5,42.707619088035784,µg/m3,24,1,1,,Insufficient hourly coverage
+Z46,Rajarajeshwari Nagar,2026-12-17 00:00:00+00:00,SO2,24.32079811612208,µg/m3,24,1,1,,Insufficient hourly coverage
+Z47,Uttarahalli,2026-12-17 00:00:00+00:00,CO,0.511488461214067,mg/m3,8,1,1,,Insufficient hourly coverage
+Z47,Uttarahalli,2026-12-17 00:00:00+00:00,NO2,21.81919728223743,µg/m3,24,1,1,,Insufficient hourly coverage
+Z47,Uttarahalli,2026-12-17 00:00:00+00:00,O3,25.371368851417163,µg/m3,8,1,1,,Insufficient hourly coverage
+Z47,Uttarahalli,2026-12-17 00:00:00+00:00,PM10,70.22764748933211,µg/m3,24,1,1,,Insufficient hourly coverage
+Z47,Uttarahalli,2026-12-17 01:00:00+00:00,PM2.5,44.890894169035036,µg/m3,24,1,1,,Insufficient hourly coverage
+Z47,Uttarahalli,2026-12-17 00:00:00+00:00,SO2,24.924277877814696,µg/m3,24,1,1,,Insufficient hourly coverage
+Z48,Bannerghatta Road,2026-12-17 00:00:00+00:00,CO,0.6092341730641397,mg/m3,8,1,1,,Insufficient hourly coverage
+Z48,Bannerghatta Road,2026-12-17 00:00:00+00:00,NO2,22.11365190700578,µg/m3,24,1,1,,Insufficient hourly coverage
+Z48,Bannerghatta Road,2026-12-17 00:00:00+00:00,O3,23.662657504173662,µg/m3,8,1,1,,Insufficient hourly coverage
+Z48,Bannerghatta Road,2026-12-17 00:00:00+00:00,PM10,70.86814946688042,µg/m3,24,1,1,,Insufficient hourly coverage
+Z48,Bannerghatta Road,2026-12-17 01:00:00+00:00,PM2.5,45.2783068010596,µg/m3,24,1,1,,Insufficient hourly coverage
+Z48,Bannerghatta Road,2026-12-17 00:00:00+00:00,SO2,29.794481510700642,µg/m3,24,1,1,,Insufficient hourly coverage
+Z49,Hoodi,2026-12-17 00:00:00+00:00,CO,0.5233838509456057,mg/m3,8,1,1,,Insufficient hourly coverage
+Z49,Hoodi,2026-12-17 00:00:00+00:00,NO2,23.956346019402332,µg/m3,24,1,1,,Insufficient hourly coverage
+Z49,Hoodi,2026-12-17 00:00:00+00:00,O3,25.379340458814518,µg/m3,8,1,1,,Insufficient hourly coverage
+Z49,Hoodi,2026-12-17 00:00:00+00:00,PM10,71.69812959770272,µg/m3,24,1,1,,Insufficient hourly coverage
+Z49,Hoodi,2026-12-17 01:00:00+00:00,PM2.5,46.357750242428985,µg/m3,24,1,1,,Insufficient hourly coverage
+Z49,Hoodi,2026-12-17 00:00:00+00:00,SO2,22.782459766733425,µg/m3,24,1,1,,Insufficient hourly coverage
+Z50,Brookefield,2026-12-17 00:00:00+00:00,CO,0.5286277763118442,mg/m3,8,1,1,,Insufficient hourly coverage
+Z50,Brookefield,2026-12-17 00:00:00+00:00,NO2,23.591824836120825,µg/m3,24,1,1,,Insufficient hourly coverage
+Z50,Brookefield,2026-12-17 00:00:00+00:00,O3,24.72347118508932,µg/m3,8,1,1,,Insufficient hourly coverage
+Z50,Brookefield,2026-12-17 00:00:00+00:00,PM10,71.42537057096976,µg/m3,24,1,1,,Insufficient hourly coverage
+Z50,Brookefield,2026-12-17 01:00:00+00:00,PM2.5,46.72147767670984,µg/m3,24,1,1,,Insufficient hourly coverage
+Z50,Brookefield,2026-12-17 00:00:00+00:00,SO2,22.899755448644445,µg/m3,24,1,1,,Insufficient hourly coverage
+Z51,Varthur,2026-12-17 00:00:00+00:00,CO,0.5305038266061254,mg/m3,8,1,1,,Insufficient hourly coverage
+Z51,Varthur,2026-12-17 00:00:00+00:00,NO2,23.434796743399225,µg/m3,24,1,1,,Insufficient hourly coverage
+Z51,Varthur,2026-12-17 00:00:00+00:00,O3,24.616262750767724,µg/m3,8,1,1,,Insufficient hourly coverage
+Z51,Varthur,2026-12-17 00:00:00+00:00,PM10,71.29043664078388,µg/m3,24,1,1,,Insufficient hourly coverage
+Z51,Varthur,2026-12-17 01:00:00+00:00,PM2.5,46.62414013409628,µg/m3,24,1,1,,Insufficient hourly coverage
+Z51,Varthur,2026-12-17 00:00:00+00:00,SO2,25.030726385474424,µg/m3,24,1,1,,Insufficient hourly coverage
+Z52,CV Raman Nagar,2026-12-17 00:00:00+00:00,CO,0.5244044999666999,mg/m3,8,1,1,,Insufficient hourly coverage
+Z52,CV Raman Nagar,2026-12-17 00:00:00+00:00,NO2,23.76935772981556,µg/m3,24,1,1,,Insufficient hourly coverage
+Z52,CV Raman Nagar,2026-12-17 00:00:00+00:00,O3,24.926265396214784,µg/m3,8,1,1,,Insufficient hourly coverage
+Z52,CV Raman Nagar,2026-12-17 00:00:00+00:00,PM10,71.78606856710356,µg/m3,24,1,1,,Insufficient hourly coverage
+Z52,CV Raman Nagar,2026-12-17 01:00:00+00:00,PM2.5,46.9802399857435,µg/m3,24,1,1,,Insufficient hourly coverage
+Z52,CV Raman Nagar,2026-12-17 00:00:00+00:00,SO2,22.70847822276948,µg/m3,24,1,1,,Insufficient hourly coverage
+Z53,Murugeshpalya,2026-12-17 00:00:00+00:00,CO,0.5268075765652133,mg/m3,8,1,1,,Insufficient hourly coverage
+Z53,Murugeshpalya,2026-12-17 00:00:00+00:00,NO2,23.990819152840935,µg/m3,24,1,1,,Insufficient hourly coverage
+Z53,Murugeshpalya,2026-12-17 00:00:00+00:00,O3,24.8582404283411,µg/m3,8,1,1,,Insufficient hourly coverage
+Z53,Murugeshpalya,2026-12-17 00:00:00+00:00,PM10,71.20599629477613,µg/m3,24,1,1,,Insufficient hourly coverage
+Z53,Murugeshpalya,2026-12-17 01:00:00+00:00,PM2.5,48.08800537175741,µg/m3,24,1,1,,Insufficient hourly coverage
+Z53,Murugeshpalya,2026-12-17 00:00:00+00:00,SO2,22.728825076928484,µg/m3,24,1,1,,Insufficient hourly coverage
+Z54,Ejipura,2026-12-17 00:00:00+00:00,CO,0.5265020044154776,mg/m3,8,1,1,,Insufficient hourly coverage
+Z54,Ejipura,2026-12-17 00:00:00+00:00,NO2,24.554689310414517,µg/m3,24,1,1,,Insufficient hourly coverage
+Z54,Ejipura,2026-12-17 00:00:00+00:00,O3,24.88062113822467,µg/m3,8,1,1,,Insufficient hourly coverage
+Z54,Ejipura,2026-12-17 00:00:00+00:00,PM10,70.65031094665187,µg/m3,24,1,1,,Insufficient hourly coverage
+Z54,Ejipura,2026-12-17 01:00:00+00:00,PM2.5,51.38256671205678,µg/m3,24,1,1,,Insufficient hourly coverage
+Z54,Ejipura,2026-12-17 00:00:00+00:00,SO2,22.383082913994997,µg/m3,24,1,1,,Insufficient hourly coverage
+Z55,Adugodi,2026-12-17 00:00:00+00:00,CO,0.5101335000530877,mg/m3,8,1,1,,Insufficient hourly coverage
+Z55,Adugodi,2026-12-17 00:00:00+00:00,NO2,23.738194235334657,µg/m3,24,1,1,,Insufficient hourly coverage
+Z55,Adugodi,2026-12-17 00:00:00+00:00,O3,24.95922439327455,µg/m3,8,1,1,,Insufficient hourly coverage
+Z55,Adugodi,2026-12-17 00:00:00+00:00,PM10,71.55768944155514,µg/m3,24,1,1,,Insufficient hourly coverage
+Z55,Adugodi,2026-12-17 01:00:00+00:00,PM2.5,55.19109580970943,µg/m3,24,1,1,,Insufficient hourly coverage
+Z55,Adugodi,2026-12-17 00:00:00+00:00,SO2,21.838625295831832,µg/m3,24,1,1,,Insufficient hourly coverage
+Z56,Hennur,2026-12-17 00:00:00+00:00,CO,0.5220495637514428,mg/m3,8,1,1,,Insufficient hourly coverage
+Z56,Hennur,2026-12-17 00:00:00+00:00,NO2,24.176306210041677,µg/m3,24,1,1,,Insufficient hourly coverage
+Z56,Hennur,2026-12-17 00:00:00+00:00,O3,25.419491447178377,µg/m3,8,1,1,,Insufficient hourly coverage
+Z56,Hennur,2026-12-17 00:00:00+00:00,PM10,73.46033171728239,µg/m3,24,1,1,,Insufficient hourly coverage
+Z56,Hennur,2026-12-17 01:00:00+00:00,PM2.5,43.78807257504109,µg/m3,24,1,1,,Insufficient hourly coverage
+Z56,Hennur,2026-12-17 00:00:00+00:00,SO2,22.554127075603276,µg/m3,24,1,1,,Insufficient hourly coverage
+Z57,Cooke Town,2026-12-17 00:00:00+00:00,CO,0.5201451621465666,mg/m3,8,1,1,,Insufficient hourly coverage
+Z57,Cooke Town,2026-12-17 00:00:00+00:00,NO2,23.823027487421392,µg/m3,24,1,1,,Insufficient hourly coverage
+Z57,Cooke Town,2026-12-17 00:00:00+00:00,O3,25.1184307687831,µg/m3,8,1,1,,Insufficient hourly coverage
+Z57,Cooke Town,2026-12-17 00:00:00+00:00,PM10,72.8617519026161,µg/m3,24,1,1,,Insufficient hourly coverage
+Z57,Cooke Town,2026-12-17 01:00:00+00:00,PM2.5,45.498188220530054,µg/m3,24,1,1,,Insufficient hourly coverage
+Z57,Cooke Town,2026-12-17 00:00:00+00:00,SO2,22.630721391531306,µg/m3,24,1,1,,Insufficient hourly coverage
+Z58,Vasanth Nagar,2026-12-17 00:00:00+00:00,CO,0.5094341167633247,mg/m3,8,1,1,,Insufficient hourly coverage
+Z58,Vasanth Nagar,2026-12-17 00:00:00+00:00,NO2,23.565146097211294,µg/m3,24,1,1,,Insufficient hourly coverage
+Z58,Vasanth Nagar,2026-12-17 00:00:00+00:00,O3,25.448401386104937,µg/m3,8,1,1,,Insufficient hourly coverage
+Z58,Vasanth Nagar,2026-12-17 00:00:00+00:00,PM10,73.00943548795581,µg/m3,24,1,1,,Insufficient hourly coverage
+Z58,Vasanth Nagar,2026-12-17 01:00:00+00:00,PM2.5,44.92286368487077,µg/m3,24,1,1,,Insufficient hourly coverage
+Z58,Vasanth Nagar,2026-12-17 00:00:00+00:00,SO2,22.492393792161412,µg/m3,24,1,1,,Insufficient hourly coverage
+Z59,Basaveshwara Nagar,2026-12-17 00:00:00+00:00,CO,0.481348142447361,mg/m3,8,1,1,,Insufficient hourly coverage
+Z59,Basaveshwara Nagar,2026-12-17 00:00:00+00:00,NO2,22.91659212360845,µg/m3,24,1,1,,Insufficient hourly coverage
+Z59,Basaveshwara Nagar,2026-12-17 00:00:00+00:00,O3,26.6367827981419,µg/m3,8,1,1,,Insufficient hourly coverage
+Z59,Basaveshwara Nagar,2026-12-17 00:00:00+00:00,PM10,72.41558747774876,µg/m3,24,1,1,,Insufficient hourly coverage
+Z59,Basaveshwara Nagar,2026-12-17 01:00:00+00:00,PM2.5,42.5887130436033,µg/m3,24,1,1,,Insufficient hourly coverage
+Z59,Basaveshwara Nagar,2026-12-17 00:00:00+00:00,SO2,21.56061149057495,µg/m3,24,1,1,,Insufficient hourly coverage
+Z60,Kodigehalli,2026-12-17 00:00:00+00:00,CO,0.5246575686704238,mg/m3,8,1,1,,Insufficient hourly coverage
+Z60,Kodigehalli,2026-12-17 00:00:00+00:00,NO2,24.374054506026088,µg/m3,24,1,1,,Insufficient hourly coverage
+Z60,Kodigehalli,2026-12-17 00:00:00+00:00,O3,25.387038089618745,µg/m3,8,1,1,,Insufficient hourly coverage
+Z60,Kodigehalli,2026-12-17 00:00:00+00:00,PM10,74.5803140879094,µg/m3,24,1,1,,Insufficient hourly coverage
+Z60,Kodigehalli,2026-12-17 01:00:00+00:00,PM2.5,41.49905693779671,µg/m3,24,1,1,,Insufficient hourly coverage
+Z60,Kodigehalli,2026-12-17 00:00:00+00:00,SO2,22.104412139097764,µg/m3,24,1,1,,Insufficient hourly coverage
+Z61,Thanisandra,2026-12-17 00:00:00+00:00,CO,0.522182039807663,mg/m3,8,1,1,,Insufficient hourly coverage
+Z61,Thanisandra,2026-12-17 00:00:00+00:00,NO2,24.16330413292852,µg/m3,24,1,1,,Insufficient hourly coverage
+Z61,Thanisandra,2026-12-17 00:00:00+00:00,O3,25.427345100375927,µg/m3,8,1,1,,Insufficient hourly coverage
+Z61,Thanisandra,2026-12-17 00:00:00+00:00,PM10,73.61587266255451,µg/m3,24,1,1,,Insufficient hourly coverage
+Z61,Thanisandra,2026-12-17 01:00:00+00:00,PM2.5,43.28236316284682,µg/m3,24,1,1,,Insufficient hourly coverage
+Z61,Thanisandra,2026-12-17 00:00:00+00:00,SO2,22.36496537239693,µg/m3,24,1,1,,Insufficient hourly coverage
+Z62,Hulimavu,2026-12-17 00:00:00+00:00,CO,0.570209233606759,mg/m3,8,1,1,,Insufficient hourly coverage
+Z62,Hulimavu,2026-12-17 00:00:00+00:00,NO2,22.745075463700967,µg/m3,24,1,1,,Insufficient hourly coverage
+Z62,Hulimavu,2026-12-17 00:00:00+00:00,O3,24.07642791021165,µg/m3,8,1,1,,Insufficient hourly coverage
+Z62,Hulimavu,2026-12-17 00:00:00+00:00,PM10,70.46916964831678,µg/m3,24,1,1,,Insufficient hourly coverage
+Z62,Hulimavu,2026-12-17 01:00:00+00:00,PM2.5,46.08059557480521,µg/m3,24,1,1,,Insufficient hourly coverage
+Z62,Hulimavu,2026-12-17 00:00:00+00:00,SO2,26.74669710737838,µg/m3,24,1,1,,Insufficient hourly coverage
